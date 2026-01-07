@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NikkDaw/React-Context/static/css/main.f855e6bc.css",
+    "main.js": "/NikkDaw/React-Context/static/js/main.e2edbb7b.js",
+    "static/js/453.8d36b2d0.chunk.js": "/NikkDaw/React-Context/static/js/453.8d36b2d0.chunk.js",
+    "index.html": "/NikkDaw/React-Context/index.html",
+    "main.f855e6bc.css.map": "/NikkDaw/React-Context/static/css/main.f855e6bc.css.map",
+    "main.e2edbb7b.js.map": "/NikkDaw/React-Context/static/js/main.e2edbb7b.js.map",
+    "453.8d36b2d0.chunk.js.map": "/NikkDaw/React-Context/static/js/453.8d36b2d0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.e2edbb7b.js"
+  ]
+}
